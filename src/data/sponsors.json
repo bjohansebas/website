@@ -1,6 +1,6 @@
 {
   "counts": {
-    "total": 5
+    "total": 6
   },
   "sponsors": [
     {
@@ -45,6 +45,15 @@
       "name": "Codemod",
       "avatar": "https://avatars.githubusercontent.com/u/78830094?v=4",
       "url": "https://codemod.com",
+      "tier": null,
+      "lastActivity": null
+    },
+    {
+      "id": 240764688,
+      "login": "Neon-Open-Source-Treasury",
+      "name": "Databricks Neon",
+      "avatar": "https://avatars.githubusercontent.com/u/240764688?v=4",
+      "url": "https://neon.com/programs/open-source",
       "tier": null,
       "lastActivity": null
     }
